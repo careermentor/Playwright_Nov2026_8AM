@@ -1,0 +1,49 @@
+https://code.visualstudio.com/download
+
+https://nodejs.org/en/download
+
+https://playwright.dev/docs/intro
+
+npm init playwright@latest
+---this will install all 3 browsers (chrome, ff and safari)
+
+npm init playwright@1.52.0
+
+npm - node package manager
+init - initilaise the project
+playwright - librabry name
+
+if installed failed
+npx playwright install
+
+npx - node package executor
+
+--to execute the playwright test
+
+npx playwright test   
+--this will run in headless mode for all the browser
+
+
+npx playwright test --headed
+---this is will launch browsers and we can see them
+
+npx playwright test --ui
+--this will run in UI iteratcive mode, can be use for debugging also
+
+npx playwright test --project=chromium
+npx playwright test --project=firefox --project=webkit
+npx playwright test --project=webkit
+
+
+npx playwright test example.spec.js
+
+--to execute automation script by using tool in VS Code
+--install extensions in VS Code: Playwright Test for VSCode
+
+
+npx playwright test --last-failed
+--whenever test case got failed, we want to run them only failed test case
+
+npx playwright test --debug
+
+
